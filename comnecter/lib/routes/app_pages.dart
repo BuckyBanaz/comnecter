@@ -10,7 +10,7 @@ import '../modules/dashboard/views/dashboard_screen.dart';
 import '../modules/dashboard/bindings/dashboard_binding.dart';
 
 class AppPages {
-  static const initial = Routes.dashboard; // Temporary, to show dashboard first
+  static const initial = Routes.welcome; // Temporary, to show dashboard first
 
   static final routes = [
     GetPage(
